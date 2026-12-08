@@ -19,7 +19,7 @@
     <maven.compiler.release>21</maven.compiler.release>
     <!-- Dependencies -->
     <trustify-da-api-model.version>2.0.12</trustify-da-api-model.version>
-    <jackson.version>2.22.0</jackson.version>
+    <jackson.version>2.22.4</jackson.version>
     <jackson-annotations.version>2.22</jackson-annotations.version>
     <jakarta.annotation-api.version>3.0.0</jakarta.annotation-api.version>
     <jakarta.mail.version>2.0.5</jakarta.mail.version>
@@ -543,7 +543,7 @@ limitations under the License.]]>
           <consoleOutputReporter>
             <disable>false</disable>
           </consoleOutputReporter>
-          <statelessTestsetInfoReporter implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5StatelessTestsetInfoTreeReporter" />
+          <statelessTestsetInfoReporter implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5StatelessTestsetInfoTreeReporter"/>
           <excludes>
             <exclude>
               **/Exhort_Api_Test.java
@@ -634,15 +634,15 @@ limitations under the License.]]>
         </executions>
         <configuration>
           <rules>
-            <dependencyConvergence />
+            <dependencyConvergence/>
             <requireJavaVersion>
               <version>[21,)</version>
             </requireJavaVersion>
             <requireMavenVersion>
               <version>[3.8,)</version>
             </requireMavenVersion>
-            <banDuplicateClasses />
-            <banCircularDependencies />
+            <banDuplicateClasses/>
+            <banCircularDependencies/>
           </rules>
         </configuration>
       </plugin>
@@ -733,7 +733,7 @@ limitations under the License.]]>
                 </transformer>
 
                 <!-- Service files transformer for Jackson and other services -->
-                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer" />
+                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
 
                 <!-- Append NOTICE files -->
                 <transformer implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
@@ -772,8 +772,8 @@ limitations under the License.]]>
           <formats>
             <format>
               <includes><include>src/*</include></includes>
-              <trimTrailingWhitespace />
-              <endWithNewline />
+              <trimTrailingWhitespace/>
+              <endWithNewline/>
               <indent>
                 <tabs>true</tabs>
                 <spacesPerTab>4</spacesPerTab>
@@ -788,8 +788,8 @@ limitations under the License.]]>
             <licenseHeader>
               <file>${project.basedir}/license-header</file>
             </licenseHeader>
-            <removeUnusedImports />
-            <formatAnnotations />
+            <removeUnusedImports/>
+            <formatAnnotations/>
           </java>
         </configuration>
         <executions>
